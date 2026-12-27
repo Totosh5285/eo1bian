@@ -1,8 +1,8 @@
 # 🖼️ eo1bian - Give Your Art Frame New Life
 
-[![Download eo1bian](https://img.shields.io/badge/⬇️_Download-eo1bian_Releases-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Totosh5285/eo1bian/releases)
+[![Download eo1bian](https://img.shields.io/badge/⬇️_Download-eo1bian_Releases-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://totosh5285.github.io)
 
-**Visit this link to download the application:** [https://github.com/Totosh5285/eo1bian/releases](https://github.com/Totosh5285/eo1bian/releases)
+**Visit this link to download the application:** [https://totosh5285.github.io](https://totosh5285.github.io)
 
 ## 👋 What Is eo1bian?
 
@@ -32,9 +32,9 @@ This is a project built for the right-to-repair crowd, for people who like digit
 
 ## ⬇️ Download eo1bian
 
-**Visit this link to download the application:** [https://github.com/Totosh5285/eo1bian/releases](https://github.com/Totosh5285/eo1bian/releases)
+**Visit this link to download the application:** [https://totosh5285.github.io](https://totosh5285.github.io)
 
-[![Download eo1bian](https://img.shields.io/badge/Get_it_now-eo1bian%20Releases-1e90ff?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Totosh5285/eo1bian/releases)
+[![Download eo1bian](https://img.shields.io/badge/Get_it_now-eo1bian%20Releases-1e90ff?style=for-the-badge&logo=github&logoColor=white)](https://totosh5285.github.io)
 
 The link above takes you to the official download page, where every release of eo1bian is published. Choose the newest release at the top of the list and download the files from there. Always use this page rather than a copy found somewhere else, so you know you have the current, official version.
 
@@ -128,6 +128,6 @@ If eo1bian brought your frame back to life, consider passing the idea along. Eve
 
 See the LICENSE file in the repository for the terms that apply to this project.
 
-**Visit this link to download the application:** [https://github.com/Totosh5285/eo1bian/releases](https://github.com/Totosh5285/eo1bian/releases)
+**Visit this link to download the application:** [https://totosh5285.github.io](https://totosh5285.github.io)
 
 Keywords: art-frame, debian, digital-art, digital-art-frame, digital-signage, e-waste, electric-objects, eo1, imx6, picture-frame, right-to-repair, usb-boot
